@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\source\\repos\\Battlearena\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|c:\\users\\student\\source\\repos\\battlearena\\battlearena\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|solutionrelative:battlearena\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|c:\\users\\student\\source\\repos\\battlearena\\battlearena\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|solutionrelative:battlearena\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|c:\\users\\student\\source\\repos\\battlearena\\battlearena\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|solutionrelative:battlearena\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|c:\\users\\student\\source\\repos\\battlearena\\battlearena\\warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|solutionrelative:battlearena\\warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|c:\\users\\student\\source\\repos\\battlearena\\battlearena\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404B1559-E82B-4BEB-9D09-04B1F6B37E1F}|Battlearena\\Battlearena.csproj|solutionrelative:battlearena\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dragon.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Dragon.cs",
+              "RelativeDocumentMoniker": "Battlearena\\Dragon.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Dragon.cs",
+              "RelativeToolTip": "Battlearena\\Dragon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:15:05.02Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mage.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Mage.cs",
+              "RelativeDocumentMoniker": "Battlearena\\Mage.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Mage.cs",
+              "RelativeToolTip": "Battlearena\\Mage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:03:26.55Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Warrior.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Warrior.cs",
+              "RelativeDocumentMoniker": "Battlearena\\Warrior.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Warrior.cs",
+              "RelativeToolTip": "Battlearena\\Warrior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:01:27.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Character.cs",
+              "RelativeDocumentMoniker": "Battlearena\\Character.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Character.cs",
+              "RelativeToolTip": "Battlearena\\Character.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:41:43.561Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Program.cs",
+              "RelativeDocumentMoniker": "Battlearena\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\Battlearena\\Battlearena\\Program.cs",
+              "RelativeToolTip": "Battlearena\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:29:07.583Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
